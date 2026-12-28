@@ -56,7 +56,10 @@ Read tools and content-config tools run freely. Output mirrors the admin REST sc
 
 ## Analytics & Orders (read-only)
 - `get_funnel_analytics(funnel_id, start_date?, end_date?)` — window capped at 31 days.
-- `funnel_orders_summary(…)`, `list_funnel_orders(…)`, `get_funnel_order(order_id)`.
+- `funnel_orders_summary(…)`, `list_funnel_orders(…)` (items include `discount_codes`), `get_funnel_order(order_id)`.
+- `get_funnel_order` also returns `discount_codes`, company / invoice info and `pricing_edits`: the history of
+  admin price / discount changes on a paid order, newest first, with `note` (why), `edited_by_email`,
+  `edited_at`, `old_values`, `new_values`. Read-only: the edit itself is done in the admin web UI (Orders).
 
 ## Capture token
 - `get_capture_token(funnel_id)` — current token (generated if absent).
