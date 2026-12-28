@@ -105,7 +105,8 @@ The server also exposes workflow **prompts** — prefer them for multi-step jobs
   `GET /api/v1/public/courses/{slug}/outline` and load a preview lesson's content on demand from
   `GET /api/v1/public/courses/{slug}/lessons/{lesson_id}`.
 - **Read-only reporting:** `get_funnel_analytics`, `funnel_orders_summary`,
-  `list_funnel_orders`, `list_leads` (never mutate during a report).
+  `list_funnel_orders`, `get_funnel_order` (includes the price / discount edit history with notes),
+  `list_leads` (never mutate during a report).
 
 Detailed tool reference: `references/tool-catalog.md`.
 
